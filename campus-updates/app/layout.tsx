@@ -93,7 +93,11 @@ export default function RootLayout({
 								<ReactQueryProvider>
 									<Layout>{children}</Layout>
 								</ReactQueryProvider>
-								<Analytics />
+								<Analytics
+									scriptSrc="/_va/script.js"
+									viewEndpoint="/_va/view"
+									eventEndpoint="/_va/event"
+								/>
 								{/* JSON-LD structured data for site */}
 								<script
 									type="application/ld+json"

@@ -58,7 +58,7 @@ const nextConfig = {
 	async headers() {
 		return [
 			{
-				source: "/:path*",
+				source: "/((?!_va(?:/|$)).*)",
 				headers: securityHeaders,
 			},
 		];
